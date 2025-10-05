@@ -46,10 +46,10 @@
     .submit()
     registration_page.should_have_registered('Yasha Kramarenko', 'yashaka@gmail.com', ...)
   ```
-   - [ ]  Только высокоуровневые шаги - отправить форму с данными или провести регистрацию через форму. Также шагом считаем подтверждение результата проделанной работы (как например, подтверждение, что регистрация прошла успешно).
+  - [ ]  Только высокоуровневые шаги - отправить форму с данными или провести регистрацию через форму. Также шагом считаем подтверждение результата проделанной работы (как например, подтверждение, что регистрация прошла успешно).
    ```python
-yasha = User(first_name='yasha', last_name='kramarenko', email='yashaka@gmail.com', ...)
-registration_page.open()
-registration_page.register(yasha)
-registration_page.should_have_registered(yasha)
+    yasha = User(first_name='yasha', last_name='kramarenko', email='yashaka@gmail.com', ...)
+    registration_page.open()
+    registration_page.register(yasha)
+    registration_page.should_have_registered(yasha)
    ```

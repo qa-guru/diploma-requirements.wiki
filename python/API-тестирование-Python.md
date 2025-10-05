@@ -7,9 +7,14 @@
 - [ ]  Указан базовый URI - `browser.config.base_url` в фикстуре в файле `conftest.py`.
 - [ ]  Все запросы выполняются через *endpoint*, без указания базового *URI*.
 
+  Не верно:
    ```python
-   ~~browser.open('http://some-site.ru/api/users')~~
-   browser.open('/users')
+      browser.open('http://some-site.ru/api/users')
+   ```
+
+  Верно:
+   ```python
+      browser.open('/users')
    ```
 
 - [ ]  Созданы схемы для валидации API запросов как для request, так и для response.

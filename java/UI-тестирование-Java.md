@@ -32,20 +32,28 @@
 
 - [ ]  В наименовании класса на конце должны присутствовать слова *Page* или же *PageObject*. Например, *LoginPage* (просто ~~Login~~ - неверное наименование класса).
 - [ ]  Свойства класса с типами данных SelenideElement ($) и ElementCollection ($$) не должны быть помечены, как static. Это грубая ошибка!
-    
+
+   *Не правильно:*
     ```java
-    ~~private final static SelenideElement firstNameInput = $("#firstName");~~
+    private final static SelenideElement firstNameInput = $("#firstName");
+    ```
+   *Правильно:*
+    ```java
     private final SelenideElement firstNameInput = $("#firstName");
     ```
     
 - [ ]  Свойства (переменные) и методы (функции), которые используются только внутри текущего класса, должны быть помечены модификатором доступа *private*, то есть “не торчать” наружу.
 - [ ]  Класс PageObject не должен ничего знать про конкретные значения, которые вводятся в ту или иную форму на UI. Методы должны быть универсальными - принимать на вход значение, после чего вводить его в форму.
     
-    ```java
-    ~~public void setFirstName() {
-            $("#firstName").setValue("Alexander");
-    }~~
-    public void setFirstName(String firstName) {
+      *Не правильно:*
+      ```java
+       public void setFirstName() {
+           $("#firstName").setValue("Alexander");
+      }
+      ```
+      *Правильно:*
+      ```java
+        public void setFirstName(String firstName) {
             $("#firstName").setValue(firstName);
-    }
-    ```
+      }
+      ```
