@@ -4,5 +4,5 @@ _________________________________
 
 👇 Выберите ваш курс
 
-1. ☕ [Требования к дипломному проекту на курсе Java Base](java/Home-Java-Basic.md)
-2. 🐍 [Требования к дипломному проекту на курсе Python Base](python/Home-Python-Basic.md) 
+1. ☕ [Java Base](java/Home-Java-Basic.md)
+2. 🐍 [Python Base](python/Home-Python-Basic.md) 
