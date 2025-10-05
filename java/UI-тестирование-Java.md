@@ -45,15 +45,15 @@
 - [ ]  Свойства (переменные) и методы (функции), которые используются только внутри текущего класса, должны быть помечены модификатором доступа *private*, то есть “не торчать” наружу.
 - [ ]  Класс PageObject не должен ничего знать про конкретные значения, которые вводятся в ту или иную форму на UI. Методы должны быть универсальными - принимать на вход значение, после чего вводить его в форму.
     
-      *Не правильно:*
-      ```java
-       public void setFirstName() {
-           $("#firstName").setValue("Alexander");
-      }
-      ```
-      *Правильно:*
-      ```java
-        public void setFirstName(String firstName) {
-            $("#firstName").setValue(firstName);
-      }
-      ```
+   *Не правильно:*
+    ```java
+    public void setFirstName() {
+        $("#firstName").setValue("Alexander");
+    }
+    ```
+   *Правильно:*
+    ```java
+    public void setFirstName(String firstName) {
+        $("#firstName").setValue(firstName);
+    }
+    ```
