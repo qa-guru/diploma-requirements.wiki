@@ -4,5 +4,5 @@ _________________________________
 
 👇 Выберите ваш курс
 
-1. ☕ [Java Base](java/Home-Java-Basic.md)
-2. 🐍 [Python Base](python/Home-Python-Basic.md) 
+1. ☕ [Java Base](https://github.com/qa-guru/diploma-requirements/wiki/Home-Java-Base)
+2. 🐍 [Python Base](https://github.com/qa-guru/diploma-requirements/wiki/Home-Python-Base) 
